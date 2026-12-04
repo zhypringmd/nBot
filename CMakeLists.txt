@@ -14,10 +14,12 @@ endif()
 
 add_library(${PROJECT_NAME} SHARED
     src/main.cpp
+    src/nbot_ui.cpp
+    src/core.cpp
 )
 
 target_include_directories(${PROJECT_NAME} PRIVATE
-    ${CMAKE_CURRENT_SOURCE_DIR}/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
 add_subdirectory(
