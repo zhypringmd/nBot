@@ -1,3 +1,4 @@
+
 {
   "geode": "5.11.2",
   "gd": {
@@ -9,22 +10,25 @@
   "version": "1.0.0",
   "developer": "Ananas Devs",
   "description": "A Geometry Dash macro recorder and playback tool.",
-  "tags": ["utility", "enhancement"],
+  "tags": [
+    "utility",
+    "enhancement"
+  ],
   "dependencies": [
-  "settings": {
-  "toggle-nbot": {
-    "name": "Open / Close nBot",
-    "description": "Toggle the nBot panel while playing.",
-    "type": "keybind",
-    "default": "Tab",
-    "category": "universal",
-    "allow-in-text-inputs": false
-  }
-}
     {
       "id": "geode.node-ids",
       "version": "v1.22.0",
       "importance": "required"
     }
-  ]
+  ],
+  "settings": {
+    "toggle-nbot": {
+      "name": "Open / Close nBot",
+      "description": "Toggle the nBot panel while playing on Windows.",
+      "type": "keybind",
+      "default": "Tab",
+      "category": "gameplay",
+      "allow-in-text-inputs": false
+    }
+  }
 }
