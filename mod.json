@@ -11,6 +11,16 @@
   "description": "A Geometry Dash macro recorder and playback tool.",
   "tags": ["utility", "enhancement"],
   "dependencies": [
+  "settings": {
+  "toggle-nbot": {
+    "name": "Open / Close nBot",
+    "description": "Toggle the nBot panel while playing.",
+    "type": "keybind",
+    "default": "Tab",
+    "category": "universal",
+    "allow-in-text-inputs": false
+  }
+}
     {
       "id": "geode.node-ids",
       "version": "v1.22.0",
