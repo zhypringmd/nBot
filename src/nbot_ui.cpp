@@ -1,4 +1,4 @@
-#include "nbot_ui.h"
+#include "nbot_ui.hpp"
 #include <imgui_internal.h>
 #include <Geode/Geode.hpp>
 #include <algorithm>
