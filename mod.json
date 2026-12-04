@@ -14,20 +14,17 @@
     "utility",
     "enhancement"
   ],
-  "dependencies": [
-    {
-      "id": "geode.node-ids",
-      "version": "v1.22.0",
-      "importance": "required"
-    }
-  ],
+  "dependencies": {
+    "geode.node-ids": ">=v1.22.0"
+  },
   "settings": {
     "toggle-nbot": {
       "name": "Open / Close nBot",
-      "description": "Toggle the nBot panel while playing on Windows.",
+      "description": "Open or close the nBot panel on Windows.",
       "type": "keybind",
       "default": "Tab",
-      "category": "gameplay",
+      "platforms": ["win"],
+      "category": "universal",
       "allow-in-text-inputs": false
     }
   }
